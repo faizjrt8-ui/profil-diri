@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>www.paiiz.com</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101820;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #101820;
+    border-bottom: 1px solid #293945;
+}
+
+.logo {
+    color: #d6b77a;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d6b77a;
+}
+
+/* CONTAINER */
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    animation: muncul 1s ease;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #d6b77a;
+    margin-bottom: 20px;
+    background: #293945;
+}
+
+.hero h1 {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.hero h1 span {
+    color: #d6b77a;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 15px;
+}
+
+.hero button {
+    margin-top: 22px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #d6b77a;
+    color: #101820;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #ffffff;
+}
+
+/* SECTION */
+
+.section {
+    background: #192630;
+    border: 1px solid #293945;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+    animation: muncul 1s ease;
+}
+
+.section h2 {
+    color: #d6b77a;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+/* BIODATA */
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #34434d;
+}
+
+.info:last-child {
+    border-bottom: none;
+}
+
+.info span:first-child {
+    color: #aaa;
+}
+
+.info span:last-child {
+    text-align: right;
+}
+
+/* HOBI */
+
+.hobby {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hobby span {
+    background: #293945;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* SOCIAL MEDIA */
+
+.social {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.social a {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #293945;
+    border: 1px solid #d6b77a;
+    border-radius: 10px;
+    color: #d6b77a;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    background: #d6b77a;
+    color: #101820;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #888;
+    font-size: 13px;
+    border-top: 1px solid #293945;
+}
+
+/* ANIMATION */
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+    nav {
+        padding: 15px;
+    }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .info {
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+    <div class="logo">@paiiz.</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">Profil</a>
+        <a href="#social">Kontak</a>
+    </div>
+</nav>
+
+<div class="container">
+
+<!-- PROFIL UTAMA -->
+
+<section class="hero" id="home">
+
+    <img src="19156.jpg"
+    alt="Foto Phaiz"
+    class="profile-img">
+
+    <h1>Halo, Saya <span>Paiiz</span></h1>
+
+    <p>Pelajar | Web Developer Pemula</p>
+
+    <button onclick="document.getElementById('about').scrollIntoView()">
+        Kenali Saya
+    </button>
+
+</section>
+
+<!-- TENTANG SAYA -->
+
+<section class="section" id="about">
+
+    <h2>Tentang Saya</h2>
+
+    <p>
+        Halo! Nama saya Faiz Abdillah.
+        Saya adalah seorang pelajar yang memiliki
+        ketertarikan pada dunia teknologi,
+        desain, dan pengembangan website.
+
+        Saya senang mempelajari hal baru,
+        mengembangkan kreativitas, dan
+        mencoba berbagai pengalaman baru.
+    </p>
+
+</section>
+
+<!-- BIODATA -->
+
+<section class="section">
+
+    <h2>Data Diri</h2>
+
+    <div class="info">
+        <span>Nama Lengkap</span>
+        <span>Faiz Abdillah</span>
+    </div>
+
+    <div class="info">
+        <span>Nama Panggilan</span>
+        <span>paiiz</span>
+    </div>
+
+    <div class="info">
+        <span>Alamat</span>
+        <span>Leces</span>
+    </div>
+
+    <div class="info">
+        <span>Status</span>
+        <span>Pelajar</span>
+    </div>
+
+    <div class="info">
+        <span>Keahlian</span>
+        <span>HTML & CSS</span>
+    </div>
+
+</section>
+
+<!-- PENDIDIKAN -->
+
+<section class="section">
+
+    <h2>Pendidikan</h2>
+
+    <div class="info">
+        <span>Status</span>
+        <span>Pelajar</span>
+    </div>
+
+    <div class="info">
+        <span>Minat Belajar</span>
+        <span>Teknologi & Desain</span>
+    </div>
+
+</section>
+
+<!-- HOBI -->
+
+<section class="section">
+
+    <h2>Hobi & Minat</h2>
+
+    <div class="hobby">
+        <span>💻 Coding</span>
+        <span>🎨 Desain</span>
+        <span>🎮 Gaming</span>
+        <span>📷 Fotografi</span>
+        <span>🎵 Musik</span>
+    </div>
+
+</section>
+
+<!-- MEDIA SOSIAL -->
+
+
+<section class="section" id="social">
+
+    <h2>Media Sosial</h2>
+
+    <p style="color:#aaa; margin-bottom:18px;">
+        Temukan saya melalui media sosial.
+    </p>
+
+    <div class="social">
+
+        <a href="https://www.tiktok.com/@scc.paiizz">
+            🎵 TikTok
+        </a>
+
+        <a href="https://www.instagram.com/scd.paiizzz?lqvp=MTZsamZsYzhudHhtOA==">
+            📷 Instagram
+        </a>
+
+    </div>
+
+</section>
+
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>© 2026 Phaiz Kokoo</p>
+    <p>Personal Profile Website</p>
+</footer>
+
+</body>
+</html>
